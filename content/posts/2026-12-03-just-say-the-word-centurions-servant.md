@@ -30,8 +30,8 @@ Lire en anglais · japonais · basque · espagnol : [Just Say the Word](https://
 
 Continuer la lecture :
 
+- [Le serviteur du centenier : dis seulement un mot — Matthew 8:5-13](https://jonathanmccallum-fr.pages.dev/2026/11/24/the-centurions-servant/)
 - [La femme cananéenne : même les petits chiens mangent les miettes](https://jonathanmccallum-fr.pages.dev/2026/11/24/the-canaanite-woman/)
 - [Le Roi serviteur : il leur a lavé les pieds](https://jonathanmccallum-fr.pages.dev/2026/11/24/the-servant-king/)
 - [Le serviteur impitoyable : beaucoup pardonné, peu pardonnant](https://jonathanmccallum-fr.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [Le paralytique par le toit : on le descendit](https://jonathanmccallum-fr.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [Le lépreux guéri : je le veux, sois pur](https://jonathanmccallum-fr.pages.dev/2026/11/24/the-leper-healed/)

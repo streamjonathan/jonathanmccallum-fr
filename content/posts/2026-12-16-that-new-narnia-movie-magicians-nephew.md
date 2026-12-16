@@ -15,7 +15,7 @@ audio: /audio/that-new-narnia-movie-fr.mp3
 
 <p class="no-dropcap">Attention, spoiler : ceci parle du film qui vient et des livres.</p>
 
-Je parle du nouveau film Narnia, Le Neveu du magicien. Je demande si le film va décevoir. J'espère qu'il restera fidèle à C. S. Lewis. Lewis est maintenant avec Dieu. Jésus utilise encore les histoires et les films. Ce film peut ouvrir une bonne discussion avec un ami.
+<p class="dc-gold">Je parle du nouveau film Narnia, Le Neveu du magicien. Je demande si le film va décevoir. J'espère qu'il restera fidèle à C. S. Lewis. Lewis est maintenant avec Dieu. Jésus utilise encore les histoires et les films. Ce film peut ouvrir une bonne discussion avec un ami.</p>
 
 [Regarder la vidéo](https://youtu.be/pIlsu71pxC0)
 

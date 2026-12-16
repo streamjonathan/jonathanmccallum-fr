@@ -74,6 +74,7 @@ module.exports = function (eleventyConfig) {
   // transform writes WebP/AVIF derivatives into _site/images itself,
   // and the share image is written there by the postbuild script.
   // Copying the originals would only bloat the deploy.
+  eleventyConfig.addPassthroughCopy({"content/audio": "audio"});
   eleventyConfig.addPassthroughCopy("CNAME");
   // Cloudflare Pages reads these from the build output root.
   eleventyConfig.addPassthroughCopy("_headers");
